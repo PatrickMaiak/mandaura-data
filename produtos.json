@@ -7,8 +7,8 @@
   "tamanho" : "11 cm",
   "descricao" : "Representa otimismo, renovação, alegria e conexão com a luz.",
   "preco" : 99,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img11cm/mandala-girassol-11cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-verde.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos11cm/mandala-girassol-11.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img11cm/mandala-girassol-11cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-verde.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos11cm/mandala-girassol-11.mp4"
 }, {
   "id" : 35,
   "bumps" : [],
@@ -18,8 +18,8 @@
   "tamanho" : "11 cm",
   "descricao" : "Representa autoconhecimento, introspecção e conexão interior.",
   "preco" : 99,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img11cm/mandala-flor-azul-e-branco.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-azul-escuro-.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos11cm/mandala-portal-azul-11.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img11cm/mandala-flor-azul-e-branco.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-azul-escuro-.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos11cm/mandala-portal-azul-11.mp4"
 }, {
   "id" : 36,
   "bumps" : [],
@@ -29,8 +29,8 @@
   "tamanho" : "11 cm",
   "descricao" : "Representa equilíbrio, serenidade e a harmonia entre o interior e o exterior.",
   "preco" : 99,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img11cm/mandala-azul-e-verde-11cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-azul-escuro-.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos11cm/mandala-harmonia-celeste-11.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img11cm/mandala-azul-e-verde-11cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-azul-escuro-.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos11cm/mandala-harmonia-celeste-11.mp4"
 }, {
   "id" : 37,
   "bumps" : [],
@@ -40,8 +40,8 @@
   "tamanho" : "11 cm",
   "descricao" : "Representa energia, alegria e força vital.",
   "preco" : 99,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img11cm/mandala-colorida-11cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-amarelo.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos11cm/mandala-essencia-da-vitalidade-11.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img11cm/mandala-colorida-11cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-amarelo.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos11cm/mandala-essencia-da-vitalidade-11.mp4"
 }, {
   "id" : 38,
   "bumps" : [],
@@ -51,8 +51,8 @@
   "tamanho" : "11 cm",
   "descricao" : "Representa luz, vitalidade, alegria e energia interior.",
   "preco" : 99,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img11cm/mandala-do-sol-11cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-verde.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos11cm/mandala-do-sol-11.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img11cm/mandala-do-sol-11cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-verde.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos11cm/mandala-do-sol-11.mp4"
 }, {
   "id" : 39,
   "bumps" : [],
@@ -62,8 +62,8 @@
   "tamanho" : "11 cm",
   "descricao" : "Representa proteção, consciência, intuição e conexão com o universo.",
   "preco" : 99,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img11cm/mandala-olho-azul-e-amarelo-11cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-azul-escuro-.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos11cm/mandala-olho-do-cosmos-11.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img11cm/mandala-olho-azul-e-amarelo-11cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-azul-escuro-.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos11cm/mandala-olho-do-cosmos-11.mp4"
 }, {
   "id" : 40,
   "bumps" : [],
@@ -73,8 +73,8 @@
   "tamanho" : "11 cm",
   "descricao" : "Representa proteção e boas vibrações.",
   "preco" : 99,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img11cm/mandala-olho-grego-11cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-azul-claro.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos11cm/mandala-olho-grego-11.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img11cm/mandala-olho-grego-11cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-azul-claro.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos11cm/mandala-olho-grego-11.mp4"
 }, {
   "id" : 41,
   "bumps" : [],
@@ -84,8 +84,8 @@
   "tamanho" : "11 cm",
   "descricao" : "Representa leveza, liberdade e clareza.",
   "preco" : 99,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img11cm/mandala-azul-e-vermelho-11cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-azul-claro.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos11cm/mandala-essencia-do-ceu-11.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img11cm/mandala-azul-e-vermelho-11cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-azul-claro.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos11cm/mandala-essencia-do-ceu-11.mp4"
 }, {
   "id" : 42,
   "bumps" : [],
@@ -95,8 +95,8 @@
   "tamanho" : "11 cm",
   "descricao" : "Representa estabilidade, presença e força.",
   "preco" : 99,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img11cm/mandala-vermelha-e-verde-11cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-vermelho.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos11cm/mandala-essencia-da-terra-11.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img11cm/mandala-vermelha-e-verde-11cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-vermelho.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos11cm/mandala-essencia-da-terra-11.mp4"
 }, {
   "id" : 43,
   "bumps" : [],
@@ -106,8 +106,8 @@
   "tamanho" : "11 cm",
   "descricao" : "Representa beleza, autoconfiança e a expressão da própria essência.",
   "preco" : 99,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img11cm/mandala-pavao-11cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-azul-claro.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos11cm/mandala-do-pavao.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img11cm/mandala-pavao-11cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-azul-claro.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos11cm/mandala-do-pavao.mp4"
 }, {
   "id" : 44,
   "bumps" : [],
@@ -117,8 +117,8 @@
   "tamanho" : "11 cm",
   "descricao" : "Representa calma, equilíbrio e clareza interior.",
   "preco" : 99,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img11cm/mandala-oceano-interior-11cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-azul-claro.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos11cm/mandala-azul.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img11cm/mandala-oceano-interior-11cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-azul-claro.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos11cm/mandala-azul.mp4"
 }, {
   "id" : 45,
   "bumps" : [],
@@ -128,8 +128,8 @@
   "tamanho" : "11 cm",
   "descricao" : "Representa recomeço, esperança e renovação.",
   "preco" : 99,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img11cm/mandala-flor-da-aurora-11cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-roxo.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos11cm/mandala-flor-da-aurora-11.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img11cm/mandala-flor-da-aurora-11cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-roxo.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos11cm/mandala-flor-da-aurora-11.mp4"
 }, {
   "id" : 47,
   "bumps" : [],
@@ -139,8 +139,8 @@
   "tamanho" : "11 cm",
   "descricao" : "Representa o despertar da consciência, evolução, abertura e conexão com o novo.",
   "preco" : 99,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img11cm/mandalaexpansao11cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-azul-claro.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos11cm/mandala-expancao.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img11cm/mandalaexpansao11cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-azul-claro.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos11cm/mandala-expancao.mp4"
 }, {
   "id" : 22,
   "bumps" : [],
@@ -150,8 +150,8 @@
   "tamanho" : "15 cm",
   "descricao" : "Representa renascimento, superação, pureza e evolução espiritual.",
   "preco" : 129,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img15cm/mandala-flor-de-lotus-furta-15cm-.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/pendulo-gota.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos15cm/mandala-flor-de-lotus-furta-cor-15.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img15cm/mandala-flor-de-lotus-furta-15cm-.jpg", "https://media.mandaura.com.br/img15cm/pendulo-gota.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos15cm/mandala-flor-de-lotus-furta-cor-15.mp4"
 }, {
   "id" : 33,
   "bumps" : [],
@@ -161,8 +161,8 @@
   "tamanho" : "15 cm",
   "descricao" : "Representa crescimento, força, ancestralidade e a conexão entre céu e terra.",
   "preco" : 129,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalaarvoredavida301.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-7-chakras.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos15cm/mandala-arvore-da-vida-15.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalaarvoredavida301.jpg", "https://media.mandaura.com.br/img15cm/esp.-7-chakras.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos15cm/mandala-arvore-da-vida-15.mp4"
 }, {
   "id" : 23,
   "bumps" : [],
@@ -172,8 +172,8 @@
   "tamanho" : "15 cm",
   "descricao" : "Representa expressão, liberdade, criatividade e alegria.",
   "preco" : 149,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/mandala-alergia-circense-15cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-verde.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos15cm/mandala-alma-colorida-15.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img15cm/mandala-alergia-circense-15cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-verde.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos15cm/mandala-alma-colorida-15.mp4"
 }, {
   "id" : 24,
   "bumps" : [],
@@ -183,8 +183,8 @@
   "tamanho" : "15 cm",
   "descricao" : "Representa força interior, paixão, coragem e energia vital.",
   "preco" : 149,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/mandala-vermelha-e-amarela-15cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-amarelo.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos15cm/mandala-coracao-de-fogo-15.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img15cm/mandala-vermelha-e-amarela-15cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-amarelo.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos15cm/mandala-coracao-de-fogo-15.mp4"
 }, {
   "id" : 25,
   "bumps" : [],
@@ -194,8 +194,8 @@
   "tamanho" : "15 cm",
   "descricao" : "Representa o despertar da consciência, evolução, abertura e conexão com o novo.",
   "preco" : 149,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/mandala-lagarto-15cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-azul-claro.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos15cm/mandala-guardia-do-ceu-15.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img15cm/mandala-lagarto-15cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-azul-claro.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos15cm/mandala-guardia-do-ceu-15.mp4"
 }, {
   "id" : 26,
   "bumps" : [],
@@ -205,8 +205,8 @@
   "tamanho" : "15 cm",
   "descricao" : "Representa luz, vitalidade, alegria e energia interior.",
   "preco" : 149,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/mandala-do-palhaco-15cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-verde.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos15cm/mandala-alegria-solar-15.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img15cm/mandala-do-palhaco-15cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-verde.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos15cm/mandala-alegria-solar-15.mp4"
 }, {
   "id" : 27,
   "bumps" : [],
@@ -216,8 +216,8 @@
   "tamanho" : "15 cm",
   "descricao" : "Representa luz, vitalidade, alegria e energia interior.",
   "preco" : 149,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/mandala-do-sol-15cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-verde.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos15cm/mandala-do-sol-15.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img15cm/mandala-do-sol-15cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-verde.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos15cm/mandala-do-sol-15.mp4"
 }, {
   "id" : 28,
   "bumps" : [],
@@ -227,8 +227,8 @@
   "tamanho" : "15 cm",
   "descricao" : "Representa leveza, calma, fluidez e renovação.",
   "preco" : 149,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/mandala-estrela-azul-15cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-azul-escuro-.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos15cm/mandala-sopro-azul-15.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img15cm/mandala-estrela-azul-15cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-azul-escuro-.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos15cm/mandala-sopro-azul-15.mp4"
 }, {
   "id" : 29,
   "bumps" : [],
@@ -238,8 +238,8 @@
   "tamanho" : "15 cm",
   "descricao" : "Representa calma, equilíbrio, paz e tranquilidade.",
   "preco" : 149,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/mandala-flor-azul-15cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-azul-claro.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos15cm/mandala-flor-azul-15.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img15cm/mandala-flor-azul-15cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-azul-claro.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos15cm/mandala-flor-azul-15.mp4"
 }, {
   "id" : 30,
   "bumps" : [],
@@ -249,8 +249,8 @@
   "tamanho" : "15 cm",
   "descricao" : "Representa felicidade, leveza, luz interior e conexão com a essência.",
   "preco" : 149,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/mandala-rosa-e-amarelo-15cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-rosa.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos15cm/mandala-luz-da-manha-15.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img15cm/mandala-rosa-e-amarelo-15cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-rosa.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos15cm/mandala-luz-da-manha-15.mp4"
 }, {
   "id" : 31,
   "bumps" : [],
@@ -260,8 +260,8 @@
   "tamanho" : "15 cm",
   "descricao" : "Representa conexão com o universo e expansão da consciência.",
   "preco" : 149,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/mandala-roxa-15cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-roxo.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos15cm/mandala-alma-estelar-15.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img15cm/mandala-roxa-15cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-roxo.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos15cm/mandala-alma-estelar-15.mp4"
 }, {
   "id" : 32,
   "bumps" : [],
@@ -271,8 +271,8 @@
   "tamanho" : "15 cm",
   "descricao" : "Representa luz, harmonia, união e o florescer do equilíbrio interior.",
   "preco" : 149,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/mandala-vitral-15cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-15cm-verde.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos15cm/mandala-jardim-de-luz-15.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img15cm/mandala-vitral-15cm.jpg", "https://media.mandaura.com.br/img15cm/esp.-15cm-verde.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos15cm/mandala-jardim-de-luz-15.mp4"
 }, {
   "id" : 11,
   "bumps" : [],
@@ -282,8 +282,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa renascimento, superação, pureza e evolução espiritual.",
   "preco" : 229,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalaflordelotusde301.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-7-chakras.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-flor-de-lotus-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalaflordelotusde301.jpg", "https://media.mandaura.com.br/img15cm/esp.-7-chakras.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-flor-de-lotus-30.mp4"
 }, {
   "id" : 10,
   "bumps" : [],
@@ -293,8 +293,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa crescimento, força, ancestralidade e a conexão entre céu e terra.",
   "preco" : 229,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalaarvoredavida301.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-7-chakras.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-arvore-da-vida-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalaarvoredavida301.jpg", "https://media.mandaura.com.br/img15cm/esp.-7-chakras.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-arvore-da-vida-30.mp4"
 }, {
   "id" : 46,
   "bumps" : [],
@@ -304,8 +304,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa proteção, equilíbrio, força e boas vibrações.",
   "preco" : 229,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/maodefatimade302.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img15cm/esp.-7-chakras.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mao-de-fatima-30-2.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/maodefatimade302.jpg", "https://media.mandaura.com.br/img15cm/esp.-7-chakras.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mao-de-fatima-30-2.mp4"
 }, {
   "id" : 2,
   "bumps" : [],
@@ -315,8 +315,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa equilíbrio, serenidade e a harmonia entre o interior e o exterior.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalaazuleverde1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalaazuleverde2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-azul-escuro.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-harmonia-celeste-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalaazuleverde1.jpg", "https://media.mandaura.com.br/img30cm/mandalaazuleverde2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-azul-escuro.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-harmonia-celeste-30.mp4"
 }, {
   "id" : 3,
   "bumps" : [],
@@ -326,8 +326,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa energia, alegria e força vital.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalacolorida1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalacolorida2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-amarelo.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-essencia-da-vitalidade-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalacolorida1.jpg", "https://media.mandaura.com.br/img30cm/mandalacolorida2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-amarelo.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-essencia-da-vitalidade-30.mp4"
 }, {
   "id" : 4,
   "bumps" : [],
@@ -337,8 +337,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa transformação, renovação, sabedoria e o poder de recomeçar.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandaladacobra1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandaladacobra2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-rosa.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-forca-da-serpente-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandaladacobra1.jpg", "https://media.mandaura.com.br/img30cm/mandaladacobra2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-rosa.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-forca-da-serpente-30.mp4"
 }, {
   "id" : 5,
   "bumps" : [],
@@ -348,8 +348,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa resiliência, proteção e a força de florescer mesmo em tempos difíceis.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandaladocacto1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandaladocacto2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-verde.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-flor-de-cacto-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandaladocacto1.jpg", "https://media.mandaura.com.br/img30cm/mandaladocacto2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-verde.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-flor-de-cacto-30.mp4"
 }, {
   "id" : 6,
   "bumps" : [],
@@ -359,8 +359,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa estabilidade, enraizamento e fortalecimento interior.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandaladodeserto1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandaladodeserto2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-verde.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-essencia-do-deserto-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandaladodeserto1.jpg", "https://media.mandaura.com.br/img30cm/mandaladodeserto2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-verde.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-essencia-do-deserto-30.mp4"
 }, {
   "id" : 7,
   "bumps" : [],
@@ -370,8 +370,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa luz, vitalidade, alegria e energia interior.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalaalegriasolar1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalaalegriasolar2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-verde.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-alegria-solar-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalaalegriasolar1.jpg", "https://media.mandaura.com.br/img30cm/mandalaalegriasolar2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-verde.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-alegria-solar-30.mp4"
 }, {
   "id" : 8,
   "bumps" : [],
@@ -381,8 +381,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa beleza, autoconfiança e a expressão da própria essência.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandaladopavao1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandaladopavao2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-azul-claro.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-do-pavao-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandaladopavao1.jpg", "https://media.mandaura.com.br/img30cm/mandaladopavao2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-azul-claro.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-do-pavao-30.mp4"
 }, {
   "id" : 9,
   "bumps" : [],
@@ -392,8 +392,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa luz, vitalidade, alegria e energia interior.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandaladosol1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandaladosol2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-verde.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-do-sol-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandaladosol1.jpg", "https://media.mandaura.com.br/img30cm/mandaladosol2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-verde.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-do-sol-30.mp4"
 }, {
   "id" : 1,
   "bumps" : [],
@@ -403,8 +403,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa calma, equilíbrio, paz e tranquilidade.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalaflorazul1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalaflorazul2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-azul-escuro.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-flor-azul-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalaflorazul1.jpg", "https://media.mandaura.com.br/img30cm/mandalaflorazul2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-azul-escuro.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-flor-azul-30.mp4"
 }, {
   "id" : 12,
   "bumps" : [],
@@ -414,8 +414,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa otimismo, renovação, alegria e conexão com a luz.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalagirassol1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalagirassol2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-verde.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-girassol-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalagirassol1.jpg", "https://media.mandaura.com.br/img30cm/mandalagirassol2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-verde.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-girassol-30.mp4"
 }, {
   "id" : 13,
   "bumps" : [],
@@ -425,8 +425,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa introspecção, transformação e conexão com o interior.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalagotica1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalagotica2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-azul-claro.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-energia-oculta.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalagotica1.jpg", "https://media.mandaura.com.br/img30cm/mandalagotica2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-azul-claro.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-energia-oculta.mp4"
 }, {
   "id" : 14,
   "bumps" : [],
@@ -436,8 +436,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa amor, acolhimento, conexão emocional e abertura do coração.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/mandalamagenta-1.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/mandalamagenta-2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-rosa.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-flor-do-amor-30-2.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalamagenta-1.jpg", "https://media.mandaura.com.br/img30cm/mandalamagenta-2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-rosa.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-flor-do-amor-30-2.mp4"
 }, {
   "id" : 15,
   "bumps" : [],
@@ -447,8 +447,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa renovação, novos ciclos, positividade e esperança.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalanossa1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalanossa2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-rosa.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-coracao-da-natureza-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalanossa1.jpg", "https://media.mandaura.com.br/img30cm/mandalanossa2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-rosa.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-coracao-da-natureza-30.mp4"
 }, {
   "id" : 16,
   "bumps" : [],
@@ -458,8 +458,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa proteção, consciência, intuição e conexão com o universo.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalaolhogrego301.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalaolhogrego302.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-azul-escuro.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-olho-do-cosmos-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalaolhogrego301.jpg", "https://media.mandaura.com.br/img30cm/mandalaolhogrego302.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-azul-escuro.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-olho-do-cosmos-30.mp4"
 }, {
   "id" : 17,
   "bumps" : [],
@@ -469,8 +469,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa proteção, força, coragem e energia vital.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalaromana1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalaromana2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-vermelho.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-escudo-solar-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalaromana1.jpg", "https://media.mandaura.com.br/img30cm/mandalaromana2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-vermelho.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-escudo-solar-30.mp4"
 }, {
   "id" : 18,
   "bumps" : [],
@@ -480,8 +480,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa intuição, espiritualidade e sabedoria interior.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalaroxa1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalaroxa2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-verde.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-portal-da-consciencia-30-3.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalaroxa1.jpg", "https://media.mandaura.com.br/img30cm/mandalaroxa2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-verde.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-portal-da-consciencia-30-3.mp4"
 }, {
   "id" : 19,
   "bumps" : [],
@@ -491,8 +491,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa leveza, liberdade e clareza.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalavermelhoeazul1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalavermelhoeazul2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-azul-claro.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-essencia-do-ceu30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalavermelhoeazul1.jpg", "https://media.mandaura.com.br/img30cm/mandalavermelhoeazul2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-azul-claro.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-essencia-do-ceu30.mp4"
 }, {
   "id" : 20,
   "bumps" : [],
@@ -502,8 +502,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa estabilidade, presença e força.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalavermelhoeverde1.jpg", "https://cdn.jsdelivr.net/gh/patrickmaiak/mandaura-media/img30cm/mandalavermelhoeverde2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-vermelho.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-essencia-da-terra-30.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandalavermelhoeverde1.jpg", "https://media.mandaura.com.br/img30cm/mandalavermelhoeverde2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-vermelho.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-essencia-da-terra-30.mp4"
 }, {
   "id" : 21,
   "bumps" : [],
@@ -513,8 +513,8 @@
   "tamanho" : "30 cm",
   "descricao" : "Representa abundância, crescimento e realização.",
   "preco" : 249,
-  "imagens" : [ "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/mandala-prosperidade-30cm.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/mandala-prosperidade-30-2.jpg", "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/img30cm/esp.-20cm-amarelo.jpg" ],
-  "video" : "https://cdn.jsdelivr.net/gh/PatrickMaiak/mandaura-media@main/videos30cm/mandala-prosperidade.mp4"
+  "imagens" : [ "https://media.mandaura.com.br/img30cm/mandala-prosperidade-30cm.jpg", "https://media.mandaura.com.br/img30cm/mandala-prosperidade-30-2.jpg", "https://media.mandaura.com.br/img30cm/esp.-20cm-amarelo.jpg" ],
+  "video" : "https://media.mandaura.com.br/videos30cm/mandala-prosperidade.mp4"
 }, {
   "id": 100,
   "bumps": [],
