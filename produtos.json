@@ -156,7 +156,7 @@
   "id" : 33,
   "bumps" : [],
   "categoria" : "mandala",
-  "disponibilidade" : false,
+  "disponibilidade" : true,
   "titulo" : "Mandala Árvore da Vida",
   "tamanho" : "15 cm",
   "descricao" : "Representa crescimento, força, ancestralidade e a conexão entre céu e terra.",
